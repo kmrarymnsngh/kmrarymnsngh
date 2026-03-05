@@ -1,6 +1,6 @@
 # Hi, I'm Aryaman 👋
 
-I'm an 11th-grade student currently balancing **JEE preparation** with a deep interest in **Quantitative Finance** and **Systems Design**. 
+I'm an 12th-grade student currently balancing **JEE preparation** with a deep interest in **Quantitative Finance** and **Systems Design**. 
 
 ### 🛠 What I’m working on:
 - **Quant Portfolio:** Building a robust Python pipeline to clean historical market data (handling stock splits/dividends/survivor bias).
