@@ -1,4 +1,4 @@
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Aryaman 👋
 
 I'm an 11th-grade student currently balancing **JEE preparation** with a deep interest in **Quantitative Finance** and **Systems Design**. 
 
